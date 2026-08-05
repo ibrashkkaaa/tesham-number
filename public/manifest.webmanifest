@@ -1,0 +1,10 @@
+{
+  "name": "TESHAM NUMBER",
+  "short_name": "TESHAM",
+  "description": "Подбор красивых мобильных номеров. Официальное оформление.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1b1c1e",
+  "theme_color": "#1b1c1e",
+  "icons": [{ "src": "/favicon.ico", "sizes": "48x48", "type": "image/x-icon" }]
+}
